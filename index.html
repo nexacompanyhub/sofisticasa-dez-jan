@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sofisticasa · Post a post dezembro e janeiro</title>
+<style>
+@font-face{font-family:"Inter Tight";font-weight:500;src:url(fonts/InterTight-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Inter Tight";font-weight:700;src:url(fonts/InterTight-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Inter Tight";font-weight:800;src:url(fonts/InterTight-800.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:600;src:url(fonts/PlayfairDisplay-600i.woff2) format("woff2");font-display:swap}
+/* VOICE: agência apresentando ao cliente; calmo, organizado, pronto para aprovar.
+   PICTURE: o celular com o grid do feed dos dois meses, no topo.
+   COLOUR and TYPE: verde-escuro Sofisticasa no topo, verde-limão nos destaques, papel claro no corpo; Inter Tight e Playfair itálico, as mesmas dos vídeos. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6ef,#121510);--card:light-dark(#ffffff,#1d211a);--ink:light-dark(#2a2e23,#eef0ea);--mute:light-dark(#5f6458,#aab0a2);--line:light-dark(#dde2d3,#323829);--verde:#04471e;--v2:light-dark(#04471e,#a9d035);--lima:#a9d035;--hero:light-dark(#04471e,#062f15);--soft:light-dark(#edf1e4,#262b22)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+h1,h2,h3{line-height:1.06;text-wrap:balance;margin:0;letter-spacing:-.02em}
+.it{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;letter-spacing:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.hero{background:var(--hero);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,5vw,72px);align-items:center}
+.lg{width:132px;background:#fff;border-radius:16px;padding:14px;display:block;margin-bottom:26px}
+.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:800}
+.hero h1 .it{color:var(--lima)}
+.hero .lead{font-size:17px;max-width:600px;opacity:.9;margin:18px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin:28px 0 0;max-width:640px}
+.stats div{border:1px solid rgba(169,208,53,.35);border-radius:14px;padding:12px 14px}
+.stats b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--lima)}.stats span{font-size:13px;opacity:.85}
+.cad{margin:22px 0 0;font-size:14px;opacity:.85;max-width:640px}
+.phone{background:#1c1f19;border-radius:44px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.scr{background:#fff;border-radius:34px;overflow:hidden;color:#262626}
+.prof{display:flex;gap:12px;align-items:center;padding:20px 16px 12px}
+.prof .av{width:58px;height:58px;border-radius:50%;border:1px solid #ddd;display:grid;place-items:center;flex:none;background:#fff;overflow:hidden}
+.prof .av img{width:50px}
+.prof b{font-size:14px;display:block}.prof span{font-size:12px;color:#777}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;height:520px;overflow-y:auto;scrollbar-width:thin}
+.grid a{position:relative;aspect-ratio:3/4;display:block;background:#eee;overflow:hidden}
+.grid img{width:100%;height:100%;object-fit:cover;display:block}
+.grid .tbd{position:absolute;inset:0;background:repeating-linear-gradient(135deg,#04471e 0 12px,#073d1c 12px 24px);color:#a9d035;display:flex;align-items:center;justify-content:center;text-align:center;font:700 10px/1.25 "Inter Tight";padding:8px}
+.grid i{position:absolute;top:6px;right:6px;width:18px;height:18px;color:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.grid em{position:absolute;left:5px;bottom:4px;font:700 10px "Inter Tight";color:#fff;font-style:normal;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);min-height:40px;display:flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{border-color:var(--v2);color:var(--v2)}
+.nav a.m{background:var(--verde);color:#fff;border-color:var(--verde);font-weight:700}
+.mes{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mes h2{font-size:clamp(30px,4vw,46px);font-weight:800;color:var(--v2)}.mes h2 .it{font-weight:600}
+.mes p{margin:8px 0 0;color:var(--mute);max-width:760px}
+.wk>h2{font-size:clamp(22px,2.6vw,30px);font-weight:800;margin:0 0 6px}
+.wk>p{color:var(--mute);margin:0 0 18px}
+.day{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;padding:24px 0;border-top:1px solid var(--line)}
+.dt b{display:block;font-size:46px;line-height:1;font-weight:800;color:var(--v2);letter-spacing:-.03em}
+.dt span{font-size:14px;color:var(--mute);display:block}
+.post{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.ph{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:8px}
+.chip{background:var(--verde);color:#fff;border-radius:99px;padding:3px 12px;font-weight:700;font-size:12px}
+.chip.Carrossel{background:var(--lima);color:var(--verde)}
+.chip.pend{background:transparent;color:var(--v2);border:1.5px dashed var(--v2)}
+.post h3{font-size:24px;font-weight:800;margin-bottom:16px}
+.pb{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px}
+.media{position:relative}
+.media video.reel{width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;display:block}
+.vazio{aspect-ratio:9/16;border-radius:14px;border:2px dashed var(--v2);background:repeating-linear-gradient(135deg,var(--soft) 0 14px,transparent 14px 28px);display:flex;flex-direction:column;justify-content:center;gap:12px;padding:26px;color:var(--v2)}
+.vazio b{font-size:13px;letter-spacing:.16em}
+.vazio p{margin:0;font-size:24px;font-weight:800;line-height:1.1;color:var(--ink)}
+.vazio span{font-size:14px;color:var(--mute)}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;border-radius:14px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative}
+.strip img,.strip video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:14px;cursor:zoom-in;background:var(--soft)}
+.strip figcaption{position:absolute;left:10px;bottom:10px;background:rgba(4,71,30,.85);color:#a9d035;font-size:11px;font-weight:700;letter-spacing:.1em;padding:3px 9px;border-radius:99px}
+.ctl{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:13px;color:var(--mute)}
+.ctl button,.cp,.lb button{font:600 13px "Inter Tight",sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;min-height:40px;min-width:44px;padding:0 14px;cursor:pointer}
+.ctl button:hover,.cp:hover{border-color:var(--v2);color:var(--v2)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--v2);outline-offset:2px}
+.lab{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--v2);margin:16px 0 6px}
+.lab:first-child{margin-top:0}
+.hook{font-size:20px;font-weight:700;margin:0}
+.box{background:var(--soft);border-radius:12px;padding:12px 14px;white-space:pre-wrap;font-size:15px;margin:0}
+.warn{border-left:3px solid var(--lima);padding:8px 12px;background:var(--soft);border-radius:0 10px 10px 0;font-size:14px;margin:14px 0 0}
+ul.clean{padding-left:18px;margin:0}ul.clean li{margin:10px 0}
+ul.clean b{color:var(--v2)}
+footer{color:var(--mute);font-size:13px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
+dialog.lb::backdrop{background:rgba(6,20,10,.9)}
+.lb .in{display:flex;flex-direction:column;align-items:center;gap:10px}
+.lb img{max-width:92vw;max-height:84vh;border-radius:12px;display:block}
+.lb .row{display:flex;gap:8px;align-items:center;color:#fff;font-size:14px}
+.apb{background:var(--soft);border-bottom:1px solid var(--line)}
+.apb .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 40px;align-items:end}
+.apb h2{font-size:clamp(22px,2.6vw,30px);font-weight:800;margin-bottom:6px}.apb p{margin:0;color:var(--mute)}
+.apb label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.apb input[type=text],.ap textarea,#txtResp{font:500 16px "Inter Tight",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;width:100%}
+.cont{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}.cont b{font-size:22px;margin-right:4px;font-weight:800}
+.chk{flex-direction:row!important;align-items:center;font-weight:500!important;cursor:pointer;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--verde)}
+.ap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line)}
+.ap textarea{min-height:84px;resize:vertical}
+.op{font:700 14px "Inter Tight",sans-serif;border-radius:99px;min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.op.ok[aria-pressed=true]{background:#2f7a3c;border-color:#2f7a3c;color:#fff}
+.op.aj[aria-pressed=true]{background:#b5561c;border-color:#b5561c;color:#fff}
+.sv{font-size:12px;color:var(--mute);flex-basis:100%}
+.st-aprovado{border-color:#2f7a3c!important;box-shadow:0 0 0 1px #2f7a3c}
+.st-ajustar{border-color:#b5561c!important;box-shadow:0 0 0 1px #b5561c}
+#respostas textarea{min-height:220px;margin:12px 0}
+@media(max-width:860px){.apb .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{max-width:360px;width:100%;justify-self:center}.pb{grid-template-columns:minmax(0,1fr)}.media{max-width:380px}}
+@media(max-width:600px){.day{grid-template-columns:minmax(0,1fr);gap:12px}.dt{display:flex;gap:10px;align-items:baseline}.dt span{display:inline}.post{padding:16px}}
+@media(prefers-reduced-motion:no-preference){.strip{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+  <div>
+    <img class="lg" src="logo.png" alt="Sofisticasa Móveis Planejados">
+    <h1>Dezembro e janeiro na Sofisticasa: <span class="it">24 posts para aprovar</span></h1>
+    <p class="lead">Post a post de 7 de dezembro a 29 de janeiro, com os Reels já editados, os carrosséis prontos (a capa de cada um é animada) e as legendas. Os Reels de janeiro que ainda não foram gravados aparecem com o espaço reservado e o texto do vídeo.</p>
+    <div class="stats" id="stats"></div>
+    <p class="cad">Três posts por semana, às 18h30 nos dias úteis e às 11h no sábado. Clique em qualquer lâmina para ver grande e dê o play nos vídeos.</p>
+  </div>
+  <div class="phone" aria-label="Prévia do grid do feed"><div class="scr">
+    <div class="prof"><div class="av"><img src="logo.png" alt=""></div><div><b>sofisticasauberaba</b><span>24 posts em dezembro e janeiro</span></div></div>
+    <div class="grid" id="grid"></div>
+  </div></div>
+</div></header>
+<nav class="nav"><div class="wrap" id="nav"></div></nav>
+<section class="band apb" id="aprovacao" hidden><div class="wrap">
+  <div><h2>Como aprovar</h2><p>Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que quer mudar. Tudo fica salvo neste link e a NEXA vê na hora. Nos Reels que ainda serão gravados, a aprovação vale para o texto e a legenda.</p></div>
+  <label>Seu nome <input type="text" id="nomeCliente" autocomplete="name" placeholder="Para sabermos quem respondeu"></label>
+  <div class="cont" id="cont"></div>
+  <label class="chk"><input type="checkbox" id="soPend"> Mostrar só o que falta responder</label>
+</div></section>
+<main id="weeks"></main>
+<section class="band apb" id="respostas" hidden><div class="wrap" style="display:block">
+  <h2>Resumo das respostas</h2><p>Atualiza sozinho. Se preferir, copie e mande no WhatsApp da NEXA.</p>
+  <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
+  <button class="cp" id="btnResp">Copiar resumo</button>
+</div></section>
+<section class="band" id="pendencias"><div class="wrap">
+  <h2 style="font-size:clamp(24px,3vw,34px);font-weight:800;margin-bottom:14px">O que falta confirmar</h2>
+  <ul class="clean" id="pend"></ul>
+  <footer><p style="margin-top:28px">NEXA · post a post Sofisticasa Móveis Planejados · dezembro de 2026 e janeiro de 2027. Suas respostas ficam salvas neste link e a NEXA vê na hora.</p></footer>
+</div></section>
+<dialog class="lb" id="lb"><div class="in"><img id="lbi" alt=""><div class="row"><button id="lbp" aria-label="Anterior">←</button><span id="lbc"></span><button id="lbn" aria-label="Próxima">→</button><button id="lbx">Fechar</button></div></div></dialog>
+<script type="application/json" id="data">{"aprov":{"pagina":"sofisticasa-dez26-jan27","sb":"https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes","key":"sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7"},"posts":[{"fmt":"Reels","id":"DEZ_V01","mes":"dez","d":7,"title":"O trabalho não acaba na entrega","pilar":"Autoridade","video":"DEZ_V01","gancho":"O que acontece DEPOIS que o montador vai embora?","legenda":"Móvel planejado não é compra de um dia. É para durar anos. 🛠️ Na Sofisticasa, todo cliente tem garantia estendida, e a cada 6 meses a gente entra em contato para saber como estão os seus móveis e fazer a manutenção. São mais de 10 anos cuidando de cada casa como se fosse a nossa. Quer um projeto feito com esse cuidado? Chama no direct ou clica no link da bio. #moveisplanejados #planejados #decoracao #casanova #sofisticasa"},{"id":"DEZ_C01","fmt":"Carrossel","mes":"dez","d":9,"title":"5 coisas para comparar no orçamento","pilar":"Educativo","legenda":"Preço é só um dos itens da conta. 📋 Salve este post para a hora de comparar orçamentos. #moveisplanejados #orcamento #dicas #sofisticasa","n":7},{"fmt":"Reels","id":"DEZ_V02","mes":"dez","d":10,"title":"3 erros que encarecem o planejado","pilar":"Educativo","video":"DEZ_V02","gancho":"3 erros que deixam seu planejado MAIS CARO","legenda":"Barato hoje, caro amanhã. 💸 Antes de fechar o seu móvel planejado, evite esses 3 erros, e salve este vídeo para consultar na hora do orçamento. Na Sofisticasa, cada projeto começa pela sua rotina, com materiais atuais e garantia estendida. #moveisplanejados #dicasdedecoracao #reforma #cozinhaplanejada #sofisticasa"},{"fmt":"Reels","id":"DEZ_V03","mes":"dez","d":12,"title":"13º salário e o seu planejado","pilar":"Sazonal","video":"DEZ_V03","gancho":"Vai receber o 13º? Olha essa ideia 👇","legenda":"E se o seu 13º virasse o primeiro passo da casa que você quer? ✨ Feche o projeto agora e entre em 2027 com ele já andando. Chama a gente no direct e descubra qual ambiente cabe no seu planejamento. #13salario #moveisplanejados #planejamento #casanova #sofisticasa"},{"fmt":"Reels","id":"DEZ_V04","mes":"dez","d":14,"title":"Prazo é compromisso","pilar":"Autoridade","video":"DEZ_V04","gancho":"A maior reclamação de quem faz planejado…","legenda":"Prazo não é estimativa. É compromisso. 📅 Na Sofisticasa, o prazo de entrega é combinado desde o começo, e cumprido. Tem uma data para a sua casa ficar pronta? Conta pra gente no direct. #moveisplanejados #prazo #mudanca #apartamentonovo #sofisticasa"},{"id":"DEZ_C02","fmt":"Carrossel","mes":"dez","d":16,"title":"O que você ganha além do móvel","pilar":"Autoridade","legenda":"O móvel é só o começo da nossa relação com você. 🤝 #posvenda #garantia #moveisplanejados #sofisticasa","n":7},{"fmt":"Reels","id":"DEZ_V05","mes":"dez","d":18,"title":"Tendências de planejados para 2027","pilar":"Desejo","video":"DEZ_V05","gancho":"Tendências de planejados para 2027","legenda":"O que vai estar em alta em 2027? 🔥 1. Tons neutros 2. Portas sem puxador aparente 3. LED embutido 4. Ambientes integrados. Na Sofisticasa, todos os produtos são 100% atuais de mercado. Qual dessas você colocaria na sua casa? Conta aqui nos comentários 👇 #tendencias2027 #moveisplanejados #decoracao #designdeinteriores #sofisticasa"},{"fmt":"Reels","id":"DEZ_V06","mes":"dez","d":21,"title":"Como funciona, do primeiro contato à manutenção","pilar":"Educativo","video":"DEZ_V06","gancho":"Como funciona fazer seu planejado (em 1 minuto)","legenda":"Do primeiro café até a manutenção de 6 em 6 meses: é assim que funciona com a Sofisticasa. ☕📐 Simples, organizado e sem surpresa. Quer começar o seu? Link na bio. #moveisplanejados #comofunciona #projeto #marcenaria #sofisticasa"},{"id":"DEZ_C03","fmt":"Carrossel","mes":"dez","d":22,"title":"Casa cheia no Natal: 5 dicas de organização","pilar":"Educativo","legenda":"Salve e mande para quem vai receber a família este ano! 🎁 #natal #organizacao #casaorganizada #sofisticasa","n":7},{"fmt":"Reels","id":"DEZ_V07","mes":"dez","d":24,"title":"Mensagem de Natal","pilar":"Relacionamento","video":"DEZ_V07","gancho":"Obrigado por fazer parte da sua casa 🎄","legenda":"Em mais de 10 anos, entramos na casa de muitas famílias, e cada uma delas faz parte da nossa história. 🎄 Toda a equipe Sofisticasa deseja a você um Natal de paz, saúde e família reunida. Feliz Natal! #feliznatal #natal2026 #sofisticasa"},{"id":"DEZ_C04","fmt":"Carrossel","mes":"dez","d":28,"title":"2026 na Sofisticasa (retrospectiva)","pilar":"Autoridade","legenda":"Cada ambiente aqui tem uma família, uma rotina e uma história. Obrigado por confiarem na Sofisticasa em 2026. Vem 2027! 🥂 #retrospectiva2026 #moveisplanejados #sofisticasa","obs":"As fotos são quadros das visitas gravadas em dezembro. Confirme se esses projetos são de 2026 e se os nomes dos ambientes estão certos.","n":7},{"fmt":"Reels","id":"DEZ_V08","mes":"dez","d":30,"title":"A promessa de 2027 para a sua casa","pilar":"Sazonal","video":"DEZ_V08","gancho":"Qual ambiente você promete mudar em 2027?","legenda":"Não deixa essa promessa para dezembro de novo. 🥂 Comenta aqui qual ambiente vai ser o seu de 2027, e a gente te ajuda a tirar do papel. Feliz Ano Novo, da equipe Sofisticasa! #anonovo #2027 #moveisplanejados #casanova #sofisticasa"},{"fmt":"Reels","id":"JAN_V01","mes":"jan","d":4,"title":"Ano novo, casa nova: por onde começar","pilar":"Educativo","video":"JAN_V01","gancho":"Ano novo, casa nova. Por onde começar?","legenda":"Quer fazer planejados em 2027? Siga essa ordem: 1. o ambiente que mais incomoda 2. quanto quer investir 3. uma empresa que mostra o projeto, combina o prazo e dá garantia de verdade. Chama no direct e comece o ano do jeito certo. ✨ #anonovocasanova #moveisplanejados #reforma2027 #sofisticasa","obs":"Gravado junto com dezembro: aparecem enfeites de Natal no fundo (gorro no letreiro e bico-de-papagaio). Se preferir, regravamos sem a decoração."},{"id":"JAN_C01","fmt":"Carrossel","mes":"jan","d":6,"title":"Checklist para planejar seus móveis em 2027","pilar":"Educativo","legenda":"Salve este checklist e comece 2027 com o projeto certo. 📌 #checklist #moveisplanejados #anonovocasanova #sofisticasa","n":8},{"fmt":"Reels","id":"JAN_V02","mes":"jan","d":8,"title":"A pergunta que ninguém faz antes de fechar","pilar":"Autoridade","video":"JAN_V02","gancho":"Faça ESSA pergunta antes de fechar seu planejado","legenda":"\"E se der problema depois?\" 🤔 Na Sofisticasa, a resposta é: garantia estendida e contato a cada 6 meses para a manutenção dos seus móveis. Você não precisa correr atrás. A gente vem até você. Link na bio. #posvenda #garantia #moveisplanejados #sofisticasa","obs":"Enfeites de Natal no fundo, como no JAN V01."},{"fmt":"Reels","id":"JAN_V03","mes":"jan","d":11,"title":"Cozinha planejada: 4 detalhes que fazem diferença","pilar":"Educativo","video":"JAN_V03","gancho":"4 detalhes que ninguém te conta sobre cozinha planejada","legenda":"Salve para a sua reforma! 📌 Triângulo de trabalho, gavetões, tomadas planejadas e ferragens com amortecimento: são os detalhes que fazem a cozinha funcionar (e durar). Manda para quem está reformando 👇 #cozinhaplanejada #cozinha #reforma #moveisplanejados #sofisticasa","obs":"Enfeites de Natal no fundo, como no JAN V01."},{"fmt":"Reels","id":"JAN_V04","mes":"jan","d":13,"title":"Volta às aulas: quarto que cresce junto","pilar":"Sazonal","video":"JAN_V04","gancho":"O quarto do seu filho está pronto para as aulas?","legenda":"Espaço para estudar, guardar e brincar, e que acompanha o crescimento. 📚 Na Sofisticasa, o quarto é desenhado pensando no hoje e no amanhã da sua família. Chama no direct! #voltaasaulas #quartoinfantil #quartoplanejado #moveisplanejados #sofisticasa","obs":"Enfeites de Natal no fundo, como no JAN V01."},{"id":"JAN_C02","fmt":"Carrossel","mes":"jan","d":15,"title":"Ambientes que a gente ama (no lugar do Antes e depois)","pilar":"Desejo","legenda":"A gente ama ver um espaço ganhar vida. 😍 Qual desses ambientes você levaria para a sua casa: 1, 2, 3, 4 ou 5? #ambientesplanejados #moveisplanejados #inspiracao #sofisticasa","obs":"O plano era um Antes e depois. Como ainda não temos as fotos de antes, fizemos a versão \"Ambientes que a gente ama\", que o próprio cronograma previa. Se a Bruna mandar as fotos de antes, trocamos.","n":7},{"fmt":"Reels","id":"JAN_V05","mes":"jan","d":18,"title":"Móvel planejado é caro?","pilar":"Educativo","video":null,"gancho":"Móvel planejado é caro? Vamos fazer a conta 🧮","legenda":"Barato é o que dura. 💡 O planejado aproveita cada centímetro, usa materiais mais resistentes e, na Sofisticasa, ainda tem garantia estendida e manutenção semestral. Quer saber quanto fica o seu? Peça seu orçamento no direct. #moveisplanejados #custobeneficio #planejado #sofisticasa","fala":"Móvel planejado é caro?\nVamos fazer essa conta direito.\n\nO móvel pronto parece mais barato.\nMas ele não aproveita o espaço, sobra canto vazio\ne, em pouco tempo, começa a soltar.\n\nO planejado é feito na medida.\nAproveita cada centímetro,\nusa materiais e ferragens mais resistentes\ne dura muito mais.\n\nQuando você divide o investimento pelos anos de uso,\na conta muda.\n\nE na Sofisticasa ainda tem garantia estendida\ne manutenção a cada 6 meses.\nOu seja: o seu investimento fica protegido.\n\nQuer saber quanto fica o seu projeto?\nPede o seu orçamento no direct."},{"id":"JAN_C03","fmt":"Carrossel","mes":"jan","d":20,"title":"Mitos e verdades sobre móveis planejados","pilar":"Educativo","legenda":"Qual desses mitos você já ouviu? 👀 #mitoseverdades #moveisplanejados #sofisticasa","n":7},{"fmt":"Reels","id":"JAN_V06","mes":"jan","d":22,"title":"Guarda-roupa que não fecha","pilar":"Educativo","video":null,"gancho":"Seu guarda-roupa não fecha? O problema pode não ser você","legenda":"Tudo tem lugar quando o projeto começa pelo que você guarda. 👗👟 Guarda-roupa e closet sob medida, com acabamentos atuais e garantia estendida. Marca aqui quem precisa ver isso 😅 #guardaroupa #closet #dormitorio #moveisplanejados #sofisticasa","fala":"Se o seu guarda-roupa vive bagunçado,\ntalvez o problema não seja você.\nÉ o móvel.\n\nUm guarda-roupa planejado começa com uma pergunta:\no que você guarda?\n\nQuantas peças ficam penduradas, quantas dobradas,\nquantos sapatos, bolsas, roupa de cama.\n\nA partir disso, a gente define cabideiro, gavetas,\nsapateira e maleiro na medida certa.\n\nResultado: tudo tem lugar,\nvocê acha tudo rápido\ne a porta fecha.\n\nNa Sofisticasa, o projeto é feito pra sua rotina,\ncom acabamentos atuais e garantia estendida.\n\nManda esse vídeo pra quem precisa de um guarda-roupa novo."},{"fmt":"Reels","id":"JAN_V07","mes":"jan","d":25,"title":"Recebeu as chaves do apartamento novo?","pilar":"Sazonal","video":null,"gancho":"Recebeu as chaves? ASSISTA antes de comprar móvel 🔑","legenda":"Apartamento novo tem espaço contado. 🔑 Meça, planeje todos os ambientes juntos e alinhe o prazo com a mudança. A Sofisticasa entrega na data combinada. Conta pra gente a data da sua mudança no direct! #apartamentonovo #chavesnamao #mudanca #moveisplanejados #sofisticasa","fala":"Recebeu as chaves do apartamento novo?\nAntes de comprar qualquer móvel, assiste isso.\n\nPrimeiro: mede e planeja.\nApartamento novo tem espaço contado,\ne móvel errado ocupa o espaço que você não tem.\n\nSegundo: pensa em todos os ambientes juntos.\nMesmo que você faça aos poucos,\no projeto completo garante que tudo combine no final.\n\nTerceiro: alinha o prazo com a sua mudança.\nA gente entrega na data combinada,\npra você não morar no meio de caixas.\n\nA Sofisticasa tem mais de 10 anos\najudando famílias a montar a casa nova.\n\nMe chama no direct\ne conta a data da sua mudança."},{"id":"JAN_C04","fmt":"Carrossel","mes":"jan","d":27,"title":"Um ambiente por vez: por onde começar","pilar":"Desejo","legenda":"Um ambiente por vez, sempre com projeto. 🏡 Qual seria o primeiro na sua casa? #moveisplanejados #ambientes #decoracao #sofisticasa","n":7},{"fmt":"Reels","id":"JAN_V08","mes":"jan","d":29,"title":"5 motivos para escolher a Sofisticasa","pilar":"Autoridade","video":null,"gancho":"5 motivos para escolher a Sofisticasa","legenda":"Mais de 10 anos ✔️ Qualidade ✔️ Prazo cumprido ✔️ Produtos 100% atuais ✔️ Garantia estendida + manutenção a cada 6 meses ✔️ Vai planejar algum ambiente esse ano? Clique no link da bio e peça seu orçamento. #moveisplanejados #sofisticasa #planejados #decoracao","fala":"Cinco motivos pra fazer seus móveis planejados com a Sofisticasa.\n\nUm: mais de 10 anos de mercado.\nExperiência que aparece em cada detalhe.\n\nDois: qualidade.\nMateriais e ferragens que aguentam o uso de verdade.\n\nTrês: prazo.\nO que a gente combina, a gente cumpre.\n\nQuatro: produtos 100% atuais de mercado.\nSeu projeto não nasce ultrapassado.\n\nCinco: um pós-venda que quase ninguém tem.\nGarantia estendida\ne contato a cada 6 meses pra manutenção dos seus móveis.\n\nSe você vai planejar algum ambiente esse ano, começa por aqui.\nClica no link da bio e pede o seu orçamento."}],"pend":[["JAN V05 a V08 ainda não foram gravados.","Os espaços estão na página com o texto e a legenda de cada um. Assim que a Bruna gravar, editamos e colocamos aqui para aprovar."],["Enfeites de Natal nos Reels de janeiro (V01 a V04).","Foram gravados no mesmo dia de dezembro e aparecem o gorro no letreiro e o bico-de-papagaio. Dá para postar assim ou regravar só esses quatro."],["Fotos dos carrosséis.","Usamos quadros das visitas gravadas a clientes (só os móveis, sem pessoas). Se tiver fotos próprias dos projetos, trocamos."],["Retrospectiva 2026 (DEZ C04).","Confirme se os 5 projetos são de 2026 e se os nomes dos ambientes estão certos."],["Antes e depois (JAN C02).","Sem as fotos de antes, entrou a versão \"Ambientes que a gente ama\". Mandando as fotos de antes e depois de 3 ambientes, montamos o antes e depois."],["Tempo da garantia estendida.","Se for um número forte (por exemplo, 5 anos), vale colocar nos vídeos e carrosséis."],["Link da bio e WhatsApp","atualizados para receber os contatos dos posts."]]}</script>
+<script>
+{
+const M=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+const dow=['dom','seg','ter','qua','qui','sex','sáb'];
+const MES={dez:[2026,12,'dezembro'],jan:[2027,1,'janeiro']};
+const dateOf=p=>new Date(MES[p.mes][0],MES[p.mes][1]-1,p.d);
+const dm=p=>pad(p.d)+'/'+pad(MES[p.mes][1]);
+const hora=p=>dateOf(p).getDay()===6?'11h':'18h30';
+const ICON={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',car:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg>'};
+const store={};let sid=0;
+const cp=t=>{const k='c'+(sid++);store[k]=t;return `<button class="cp" data-k="${k}">Copiar</button>`};
+const P=M.posts;
+const nome=p=>p.id.replace('_',' ');
+const reels=P.filter(p=>p.fmt==='Reels'),car=P.filter(p=>p.fmt==='Carrossel');
+
+$('stats').innerHTML=[[P.length,'posts no feed'],[reels.filter(p=>p.video).length,'Reels editados'],[reels.filter(p=>!p.video).length,'Reels a gravar'],[car.length,'carrosséis'],[car.reduce((n,p)=>n+p.n,0),'lâminas prontas']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+
+/* grid: mais novo primeiro, como no perfil */
+$('grid').innerHTML=[...P].reverse().map(p=>{const img=p.fmt==='Carrossel'?`artes/${p.id}_1.jpg`:p.video?`videos/${p.video}.jpg`:'';
+ return `<a href="#${p.id}" title="${esc(nome(p)+' · '+p.title)}">${img?`<img loading="lazy" src="${img}" alt="${esc(p.title)}">`:`<span class="tbd">EM GRAVAÇÃO<br>${esc(p.title)}</span>`}<i>${p.fmt==='Carrossel'?ICON.car:ICON.play}</i><em>${dm(p)}</em></a>`}).join('');
+
+/* semanas (seg a dom), separadas por mês */
+const weeks=[];for(const p of P){const d=dateOf(p),mon=new Date(d);mon.setDate(d.getDate()-((d.getDay()+6)%7));const k=mon.toDateString();let w=weeks[weeks.length-1];if(!w||w.k!==k){w={k,mon,ps:[]};weeks.push(w)}w.ps.push(p)}
+const fim=w=>{const s=new Date(w.mon);s.setDate(s.getDate()+6);return s};
+const fd=d=>pad(d.getDate())+'/'+pad(d.getMonth()+1);
+let navH='',body='',mesAtual='';
+weeks.forEach((w,i)=>{const m=w.ps[0].mes;
+ if(m!==mesAtual){mesAtual=m;const ps=P.filter(p=>p.mes===m);navH+=`<a class="m" href="#m-${m}">${MES[m][2][0].toUpperCase()+MES[m][2].slice(1)}</a>`;
+  body+=`<section class="band mes" id="m-${m}"><div class="wrap"><h2>${MES[m][2][0].toUpperCase()+MES[m][2].slice(1)} <span class="it">de ${MES[m][0]}</span></h2><p>${ps.filter(p=>p.fmt==='Reels').length} Reels e ${ps.filter(p=>p.fmt==='Carrossel').length} carrosséis. ${m==='dez'?'Foco em construir confiança: 13º salário, tendências 2027, Natal e a virada.':'Ano novo, casa nova: reforma, apartamento novo e volta às aulas, com chamada direta para o orçamento.'}</p></div></section>`}
+ navH+=`<a href="#s${i+1}">${fd(w.mon)} a ${fd(fim(w))}</a>`;
+ body+=`<section class="band wk" id="s${i+1}"><div class="wrap"><h2>Semana de ${fd(w.mon)} a ${fd(fim(w))}</h2><p>${w.ps.map(p=>p.fmt).join(' · ')}</p>${w.ps.map(day).join('')}</div></section>`});
+$('nav').innerHTML=navH+'<a href="#pendencias">Pendências</a><a href="#respostas">Respostas</a>';
+$('weeks').innerHTML=body;
+
+function media(p){
+ if(p.fmt==='Reels')return p.video?`<div class="media"><video class="reel" controls playsinline preload="none" poster="videos/${p.video}.jpg" src="videos/${p.video}.mp4"></video></div>`
+  :`<div class="media"><div class="vazio"><b>RESERVADO</b><p>${esc(p.title)}</p><span>Vídeo ainda não gravado. Assim que a Bruna gravar, ele entra aqui editado.</span></div></div>`;
+ const ks=Array.from({length:p.n},(_,i)=>p.id+'_'+(i+1));
+ return `<div class="media"><div class="strip">${ks.map((k,i)=>i===0?`<figure><video autoplay muted loop playsinline preload="metadata" poster="artes/${k}.jpg" src="artes/${k}.mp4" data-g="${p.id}" data-i="0" data-src="artes/${k}.jpg"></video><figcaption>CAPA ANIMADA</figcaption></figure>`:`<figure><img loading="lazy" src="artes/${k}.jpg" alt="${esc(p.title)}, lâmina ${i+1}" data-g="${p.id}" data-i="${i}"></figure>`).join('')}</div><div class="ctl"><button data-s="-1" aria-label="Lâmina anterior">←</button><span>${p.n} lâminas · arraste</span><button data-s="1" aria-label="Próxima lâmina">→</button></div></div>`}
+function txt(p){let h='';
+ if(p.fmt==='Reels'){
+  h+=`<p class="lab">Texto na tela (gancho)</p><p class="hook">${esc(p.gancho)}</p>`;
+  if(!p.video)h+=`<p class="lab"><span>Roteiro para o teleprompter</span>${cp(p.fala)}</p><p class="box">${esc(p.fala)}</p>`;
+ } else h+=`<p class="lab">Formato</p><p style="margin:0">Carrossel 4:5 com ${p.n} lâminas. A primeira é animada (5 s, posta como vídeo na capa) e as outras são imagens.</p>`;
+ h+=`<p class="lab"><span>Legenda</span>${cp(p.legenda)}</p><p class="box">${esc(p.legenda)}</p>`;
+ if(p.obs)h+=`<div class="warn">${esc(p.obs)}</div>`;
+ return h}
+function day(p){return `<article class="day" id="d-${p.id}"><div class="dt"><b>${dm(p)}</b><span>${dow[dateOf(p).getDay()]} · ${hora(p)}</span></div>
+ <div class="post" id="${p.id}"><div class="ph"><span class="chip ${p.fmt}">${esc(p.fmt)}</span>${p.fmt==='Reels'&&!p.video?'<span class="chip pend">a gravar</span>':''}<b>${esc(nome(p))}</b> · ${esc(p.pilar)}</div><h3>${esc(p.title)}</h3><div class="pb">${media(p)}<div>${txt(p)}${apw(p.id)}</div></div></div></article>`}
+function apw(id){return `<div class="ap" data-id="${id}"><button class="op ok" aria-pressed="false">✓ Aprovado</button><button class="op aj" aria-pressed="false">Ajustar</button><span class="sv"></span><textarea hidden placeholder="O que você quer mudar?" aria-label="Ajuste para ${id}"></textarea></div>`}
+$('pend').innerHTML=M.pend.map(([b,t])=>`<li><b>${esc(b)}</b> ${esc(t)}</li>`).join('');
+
+/* aprovação (GitHub Pages + Supabase, mesmo protocolo dos outros clientes NEXA) */
+{
+ const A=M.aprov, H={apikey:A.key,'Content-Type':'application/json'}, LS='aprov-'+A.pagina;
+ const itens=P.map(p=>({id:p.id,t:p.fmt+' '+nome(p)+' · '+p.title,dm:dm(p)}));
+ let est={};try{est=JSON.parse(localStorage.getItem(LS)||'{}')}catch(_){}
+ const quem={},tm={};let digit=false;
+ const nomeC=()=>{try{return localStorage.getItem(LS+'-nome')||''}catch(_){return ''}};
+ const quando=iso=>{try{const d=new Date(iso);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(_){return ''}};
+ const rot=v=>v&&(v.status||v.nota)?'Salvo'+(v.nome?' por '+v.nome:'')+' · '+quando(v.atualizado):'';
+ const box=id=>document.querySelector(`.ap[data-id="${id}"]`);
+ const pinta=id=>{const b=box(id);if(!b)return;const s=(est[id]||{}).status||'';b.querySelector('.ok').setAttribute('aria-pressed',s==='aprovado');b.querySelector('.aj').setAttribute('aria-pressed',s==='ajustar');const c=b.closest('.post');c.classList.toggle('st-aprovado',s==='aprovado');c.classList.toggle('st-ajustar',s==='ajustar');const ta=b.querySelector('textarea');ta.hidden=s!=='ajustar';if(document.activeElement!==ta)ta.value=(est[id]||{}).nota||''};
+ const sv=(id,t)=>{const b=box(id);if(b)b.querySelector('.sv').textContent=t};
+ const resumo=()=>{let ok=0,aj=0;itens.forEach(i=>{const s=(est[i.id]||{}).status;if(s==='aprovado')ok++;else if(s==='ajustar')aj++});
+  $('cont').innerHTML=[[itens.length,'posts'],[ok,'aprovados'],[aj,'para ajustar'],[itens.length-ok-aj,'sem resposta']].map(([n,l])=>`<span><b>${n}</b>${l}</span>`).join('');
+  const L=['Sofisticasa · aprovação de dezembro e janeiro',''],ap=itens.filter(i=>(est[i.id]||{}).status==='aprovado'),aj2=itens.filter(i=>(est[i.id]||{}).status==='ajustar'),pe=itens.filter(i=>!(est[i.id]||{}).status);
+  L.push('APROVADOS ('+ap.length+'): '+(ap.map(i=>i.id.replace('_',' ')).join(', ')||'nenhum'),'','AJUSTES ('+aj2.length+'):');aj2.forEach(i=>L.push('• '+i.dm+' '+i.t+': '+(((est[i.id]||{}).nota||'').trim()||'sem detalhe')));
+  if(pe.length)L.push('','SEM RESPOSTA ('+pe.length+'): '+pe.map(i=>i.id.replace('_',' ')).join(', '));$('txtResp').value=L.join('\n');
+  const so=$('soPend').checked;document.querySelectorAll('.day').forEach(d=>{const ids=[...d.querySelectorAll('.ap')].map(b=>b.dataset.id);d.hidden=so&&ids.length&&ids.every(i=>(est[i]||{}).status)})};
+ const salva=id=>{try{localStorage.setItem(LS,JSON.stringify(est))}catch(_){}resumo();clearTimeout(tm[id]);sv(id,'Salvando…');
+  tm[id]=setTimeout(async()=>{const st=est[id]||{};try{const r=await fetch(A.sb+'?on_conflict=pagina,post_id',{method:'POST',headers:Object.assign({},H,{Prefer:'resolution=merge-duplicates,return=representation'}),body:JSON.stringify({pagina:A.pagina,post_id:id,status:st.status||'',nota:st.nota||'',nome:nomeC()})});if(!r.ok)throw 0;const j=await r.json();if(j[0])quem[id]=j[0];sv(id,'Salvo ✓ '+(quem[id]?quando(quem[id].atualizado):''))}catch(_){sv(id,'Não salvou: verifique a internet e toque de novo')}delete tm[id]},700)};
+ const carrega=async()=>{try{const r=await fetch(A.sb+'?pagina=eq.'+encodeURIComponent(A.pagina)+'&select=post_id,status,nota,nome,atualizado',{headers:H,cache:'no-store'});if(!r.ok)return;const rows=await r.json();
+  rows.forEach(v=>{quem[v.post_id]=v;if(tm[v.post_id])return;const e=est[v.post_id]||{};if((v.status||'')!==(e.status||'')||(v.nota||'')!==(e.nota||'')){if(digit&&box(v.post_id)&&box(v.post_id).contains(document.activeElement))return;est[v.post_id]={status:v.status||'',nota:v.nota||''};pinta(v.post_id)}sv(v.post_id,rot(v))});
+  try{localStorage.setItem(LS,JSON.stringify(est))}catch(_){}resumo()}catch(_){}};
+ document.querySelectorAll('.ap').forEach(b=>{const id=b.dataset.id,ta=b.querySelector('textarea');
+  const marca=s=>{const a=(est[id]||{}).status;est[id]=Object.assign({},est[id],{status:a===s?'':s});pinta(id);salva(id);if(est[id].status==='ajustar')ta.focus()};
+  b.querySelector('.ok').addEventListener('click',()=>marca('aprovado'));b.querySelector('.aj').addEventListener('click',()=>marca('ajustar'));
+  ta.addEventListener('focus',()=>digit=true);ta.addEventListener('blur',()=>digit=false);
+  ta.addEventListener('input',()=>{est[id]=Object.assign({},est[id],{nota:ta.value});salva(id)});pinta(id)});
+ const inN=$('nomeCliente');inN.value=nomeC();inN.addEventListener('input',()=>{try{localStorage.setItem(LS+'-nome',inN.value.trim())}catch(_){}});
+ $('soPend').addEventListener('change',resumo);
+ $('btnResp').addEventListener('click',async()=>{const t=$('txtResp');try{await navigator.clipboard.writeText(t.value);$('btnResp').textContent='Copiado'}catch(_){t.focus();t.select();$('btnResp').textContent='Selecione e copie'}setTimeout(()=>$('btnResp').textContent='Copiar resumo',1600)});
+ $('aprovacao').hidden=false;$('respostas').hidden=false;resumo();carrega();setInterval(carrega,10000);
+}
+/* um vídeo de Reels por vez */
+document.addEventListener('play',e=>{if(e.target.classList.contains('reel'))document.querySelectorAll('video.reel').forEach(v=>{if(v!==e.target)v.pause()})},true);
+/* copiar, setas e lâmina grande */
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('.cp');if(b&&b.dataset.k){const t=store[b.dataset.k];let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(_){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{ok=document.execCommand('copy')}catch(__){}a.remove()}b.textContent=ok?'Copiado':'Selecione e copie';setTimeout(()=>b.textContent='Copiar',1600);return}
+ const s=e.target.closest('[data-s]');if(s){const st=s.closest('.media').querySelector('.strip');st.scrollBy({left:st.clientWidth*+s.dataset.s});return}
+ const im=e.target.closest('[data-g]');if(im)openLb(im.dataset.g,+im.dataset.i);
+});
+const lb=$('lb');let cur=[],ci=0;
+const show=()=>{$('lbi').src=cur[ci];$('lbc').textContent=(ci+1)+' / '+cur.length};
+function openLb(g,i){cur=[...document.querySelectorAll(`[data-g="${g}"]`)].sort((a,b)=>a.dataset.i-b.dataset.i).map(x=>x.dataset.src||x.getAttribute('src'));ci=i;show();try{lb.showModal()}catch(_){lb.setAttribute('open','')}}
+$('lbp').onclick=()=>{ci=(ci-1+cur.length)%cur.length;show()};
+$('lbn').onclick=()=>{ci=(ci+1)%cur.length;show()};
+$('lbx').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.addEventListener('keydown',e=>{if(lb.open){if(e.key==='ArrowLeft')$('lbp').click();if(e.key==='ArrowRight')$('lbn').click()}});
+}
+</script>
+</body>
+</html>
